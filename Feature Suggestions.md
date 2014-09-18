@@ -56,7 +56,8 @@ SDK:
 6. "Render" / "ingame" like editor. Not WYSIWYG, but for example, having proper
    lighting settings which are configurable from a weather editor in-editor.
 
-Weapon related changes
+Weapon related changes:
+
 1. Add ability to give weapons like the Abakan the ability to specify a fire
    mode where they fire at a different RPM (Abakan fires 2 shots at 1800rpm.
    The new AK-12 fires 3 shots at 1,000rpm. I'm not adding an AK-12,
