@@ -691,7 +691,7 @@ declaration.
     class Server : public IServer
     {
         ...
-        virtual void OnClientConnected(IClient* client);
+        virtual void OnClientConnected(IClient *client);
         ...
     };
 ```
@@ -700,7 +700,7 @@ declaration.
     class Server : public IServer
     {
         ...
-        virtual void OnClientConnected(IClient* client) override;
+        virtual void OnClientConnected(IClient *client) override;
         ...
     };
 ```
