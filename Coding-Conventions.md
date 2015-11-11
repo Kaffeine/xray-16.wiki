@@ -1,3 +1,12 @@
+Table of Contents
+=================
+  * [Common things](#common-things)
+  * [Naming conventions](#naming-conventions)
+  * [Header guards](#header-guards)
+  * [End of file](#end-of-file)
+  * [Conditional compilation and preprocessor directives](#conditional-compilation-and-preprocessor-directives)
+  * [File naming and mandatory content](#file-naming-and-mandatory-content)
+
 ### Common things
 Shift width (indentation) is 4 spaces.
 
