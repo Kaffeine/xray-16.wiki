@@ -1,12 +1,21 @@
 Libraries unbundling status:
-- [ ] ODE
-- [ ] Lzo
-- [ ] TinyXML
-- [ ] LuaBind
-- [ ] LuaJit
+- [ ] LuaBind (???)
+- [ ] LuaJit https://github.com/OpenXRay/xray-16/issues/33
+- [ ] TinyXML https://github.com/OpenXRay/xray-16/issues/43
+- [ ] ODE https://github.com/OpenXRay/xray-16/issues/44
+- [ ] OpenAL https://github.com/OpenXRay/xray-16/issues/45
+- [ ] GameSpy (???) https://github.com/OpenXRay/xray-16/issues/46
+- [ ] Lzo https://github.com/OpenXRay/xray-16/issues/47
+- [ ] PPM https://github.com/OpenXRay/xray-16/issues/48
+- [ ] hxGrid  https://github.com/OpenXRay/xray-16/issues/49
 - [x] OpenSSL
 
 Linux port status:
+- [ ] Use CMake as build system https://github.com/OpenXRay/xray-16/issues/21
+- [ ] Module control
+  - [ ] Remove dll suffix from module names https://github.com/OpenXRay/xray-16/issues/78
+  - [ ] LoadLibrary/GetProcAddress into methods in core
+  - [ ] Implemend SDL backend.
 - [ ] xrCore
   - [ ] Core (WIP)
   - [ ] VFS, Locator
@@ -38,8 +47,8 @@ Linux port status:
   - [ ] SDL backend for Input system (currently works via DirectInput)
   - [ ] SDL backend for Window system (currently works via DirectX)
 - [ ] xrRender
-  - [ ] OpenGL render (Branch for XRay-1.5 is available at https://github.com/OpenXRay/xray/commits/dev)
-  - [ ] Actual porting
+  - [ ] Add OpenGL render (Branch for XRay-1.5 is available at https://github.com/OpenXRay/xray/commits/dev)
+  - [ ] Actual port
 - [ ] xrAI
 - [ ] xrPhysics
 - [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
