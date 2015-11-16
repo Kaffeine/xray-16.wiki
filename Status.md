@@ -1,0 +1,47 @@
+Libraries unbundling status:
+- [ ] ODE
+- [ ] Lzo
+- [ ] TinyXML
+- [ ] LuaBind
+- [ ] LuaJit
+- [x] OpenSSL
+
+Linux port status:
+- [ ] xrCore
+  - [ ] Core (WIP)
+  - [ ] VFS, Locator
+  - [ ] Memory
+    - [x] Alloc/Free (Forced pure allocations)
+    - [x] Pool
+    - [ ] Usage info
+    - [ ] Align
+  - [ ] CPU
+    - [ ] Detection
+    - [ ] Math
+  - [x] xrIni
+  - [x] Strings
+    - [x] xrString
+    - [x] xrTrims
+  - [x] Animation
+  - [x] Containers
+  - [x] Crypto
+  - [x] Media
+  - [x] PostProcess
+  - [x] Text
+  - [ ] Threading
+    - [x] Lock
+    - [ ] Event
+    - [ ] Trivial Threads API
+  - [ ] LZO Wrapper
+  - [ ] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
+- [ ] xrEngine
+  - [ ] SDL backend for Input system (currently works via DirectInput)
+  - [ ] SDL backend for Window system (currently works via DirectX)
+- [ ] xrRender
+  - [ ] OpenGL render (Branch for XRay-1.5 is available at https://github.com/OpenXRay/xray/commits/dev)
+  - [ ] Actual porting
+- [ ] xrAI
+- [ ] xrPhysics
+- [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
+- [ ] xrSound
+- [ ] xrXMLParser (Should be easy enough)
