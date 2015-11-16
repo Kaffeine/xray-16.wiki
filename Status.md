@@ -16,7 +16,7 @@ Linux port status:
   - [ ] Remove dll suffix from module names https://github.com/OpenXRay/xray-16/issues/78
   - [ ] LoadLibrary/GetProcAddress into methods in core
   - [ ] Implemend SDL backend.
-- [ ] xrCore
+- [ ] xrCore (see https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt per-file build status)
   - [ ] Core (WIP)
   - [ ] VFS, Locator
   - [ ] Memory
@@ -43,7 +43,7 @@ Linux port status:
     - [ ] Trivial Threads API
   - [ ] LZO Wrapper
   - [ ] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
-- [ ] xrEngine
+- [ ] xrEngine (see https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt per-file build status)
   - [ ] SDL backend for Input system (currently works via DirectInput)
   - [ ] SDL backend for Window system (currently works via DirectX)
 - [ ] xrRender
