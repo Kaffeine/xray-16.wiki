@@ -1,6 +1,6 @@
 Libraries unbundling status:
-- [ ] LuaBind (???)
-- [ ] LuaJit https://github.com/OpenXRay/xray-16/issues/33
+- [x] LuaBind (???)
+- [x] LuaJit https://github.com/OpenXRay/xray-16/issues/33
 - [ ] TinyXML https://github.com/OpenXRay/xray-16/issues/43
 - [ ] ODE (Probably we have to use bundled ODE for the initial port) https://github.com/OpenXRay/xray-16/issues/44
 - [ ] OpenAL https://github.com/OpenXRay/xray-16/issues/45
