@@ -2,12 +2,11 @@ Libraries unbundling status:
 - [ ] LuaBind (???)
 - [ ] LuaJit https://github.com/OpenXRay/xray-16/issues/33
 - [ ] TinyXML https://github.com/OpenXRay/xray-16/issues/43
-- [ ] ODE https://github.com/OpenXRay/xray-16/issues/44
+- [ ] ODE (Probably we have to use bundled ODE for the initial port) https://github.com/OpenXRay/xray-16/issues/44
 - [ ] OpenAL https://github.com/OpenXRay/xray-16/issues/45
 - [ ] GameSpy (???) https://github.com/OpenXRay/xray-16/issues/46
 - [ ] Lzo https://github.com/OpenXRay/xray-16/issues/47
 - [ ] PPM https://github.com/OpenXRay/xray-16/issues/48
-- [ ] hxGrid  https://github.com/OpenXRay/xray-16/issues/49
 - [x] OpenSSL
 
 Linux port status:
