@@ -1,21 +1,21 @@
 Libraries unbundling status:
 - [x] LuaBind (???)
-- [x] LuaJit https://github.com/OpenXRay/xray-16/issues/33
-- [ ] TinyXML https://github.com/OpenXRay/xray-16/issues/43
-- [ ] ODE (Probably we have to use bundled ODE for the initial port) https://github.com/OpenXRay/xray-16/issues/44
-- [ ] OpenAL https://github.com/OpenXRay/xray-16/issues/45
-- [ ] GameSpy (???) https://github.com/OpenXRay/xray-16/issues/46
-- [ ] Lzo https://github.com/OpenXRay/xray-16/issues/47
-- [ ] PPM https://github.com/OpenXRay/xray-16/issues/48
+- [x] LuaJit [#33](https://github.com/OpenXRay/xray-16/issues/33)
+- [ ] TinyXML [#43](https://github.com/OpenXRay/xray-16/issues/43)
+- [ ] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Probably we have to use bundled ODE for the initial port)
+- [ ] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)
+- [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
+- [ ] Lzo [#47] (https://github.com/OpenXRay/xray-16/issues/47)
+- [ ] PPM [#48] (https://github.com/OpenXRay/xray-16/issues/48)
 - [x] OpenSSL
 
 Linux port status:
-- [ ] Use CMake as build system https://github.com/OpenXRay/xray-16/issues/21
+- [ ] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
 - [ ] Module control
-  - [ ] Remove dll suffix from module names https://github.com/OpenXRay/xray-16/issues/78
+  - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
   - [ ] LoadLibrary/GetProcAddress into methods in core
   - [ ] Implemend SDL backend.
-- [ ] xrCore (see https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt per-file build status)
+- [ ] xrCore (see [src/xrCore/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt) for per-file build status)
   - [ ] Core (WIP)
   - [ ] VFS, Locator
   - [ ] Memory
@@ -42,7 +42,7 @@ Linux port status:
     - [ ] Trivial Threads API
   - [ ] LZO Wrapper
   - [ ] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
-- [ ] xrEngine (see https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt per-file build status)
+- [ ] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
   - [ ] SDL backend for Input system (currently works via DirectInput)
   - [ ] SDL backend for Window system (currently works via DirectX)
 - [ ] xrRender
@@ -51,5 +51,5 @@ Linux port status:
 - [ ] xrAI
 - [ ] xrPhysics
 - [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
-- [ ] xrSound
+- [ ] xrSound (OpenAL soft seems to fit all requirements, but we need to make EAX an optional dependency [#83](https://github.com/OpenXRay/xray-16/issues/83)
 - [ ] xrXMLParser (Should be easy enough)
