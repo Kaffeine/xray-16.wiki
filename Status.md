@@ -13,6 +13,7 @@ Linux port status:
 - [ ] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
 - [ ] Module control
   - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
+  - [ ] Decide on mangled name of loadable procedures (make them pure C functions?)
   - [ ] LoadLibrary/GetProcAddress into methods in core
   - [ ] Implemend SDL backend.
 - [ ] xrCore (see [src/xrCore/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt) for per-file build status)
