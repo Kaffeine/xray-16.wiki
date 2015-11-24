@@ -47,7 +47,7 @@ Linux port status:
   - [ ] SDL backend for Input system (currently works via DirectInput)
   - [ ] SDL backend for Window system (currently works via DirectX)
 - [ ] xrRender
-  - [ ] Add OpenGL render (Branch for XRay-1.5 is available at https://github.com/OpenXRay/xray/commits/dev)
+  - [ ] Add OpenGL render (Branch at https://github.com/Armada651/xray-16/commits/opengl)
   - [ ] Actual port
 - [ ] xrAI
 - [ ] xrPhysics
