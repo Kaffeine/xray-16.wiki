@@ -1,8 +1,8 @@
 Libraries unbundling status:
-- [x] LuaBind (???)
+- [x] LuaBind (Use custom version for initial port)
 - [x] LuaJit [#33](https://github.com/OpenXRay/xray-16/issues/33)
 - [ ] TinyXML [#43](https://github.com/OpenXRay/xray-16/issues/43)
-- [ ] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Probably we have to use bundled ODE for the initial port)
+- [ ] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Use custom version for initial port)
 - [ ] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)
 - [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
 - [ ] Lzo [#47] (https://github.com/OpenXRay/xray-16/issues/47)
@@ -14,8 +14,8 @@ Linux port status:
 - [ ] Module control
   - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
   - [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/OpenXRay/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
-  - [ ] LoadLibrary/GetProcAddress into methods in core
-  - [ ] Implemend SDL backend.
+  - [x] LoadLibrary/GetProcAddress into methods in core
+  - [ ] Implemend SDL backend (done, not pushed yet)
 - [ ] xrCore (see [src/xrCore/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt) for per-file build status)
   - [ ] Core (WIP)
   - [ ] VFS, Locator
