@@ -17,7 +17,12 @@ Linux port status:
 - [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
 - [ ] xrCore module (see [src/xrCore/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt))
   - [ ] xrCore (WIP)
-  - [ ] VFS, Locator
+  - [ ] Locator
+    - [ ] Fix everything being lowered
+    - [ ] Decide on forward <-> backward slashes. Note, that game resources also have paths.
+    - [ ] Introduce DirectoryLookup API
+    - [ ] Implement the API for posix.
+  - [ ] VFS
   - [x] xrIni
   - [x] Introduce module lookup abstraction
     - [x] Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods
