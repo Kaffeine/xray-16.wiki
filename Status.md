@@ -14,6 +14,7 @@ Linux port status:
   - [ ] Linux build (WIP)
 - [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/OpenXRay/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
+- [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
 - [ ] xrCore module (see [src/xrCore/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt))
   - [ ] xrCore (WIP)
   - [ ] VFS, Locator
