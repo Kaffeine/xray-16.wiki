@@ -24,7 +24,6 @@ Linux port status:
     - [ ] Implement the API for posix.
   - [ ] VFS
   - [x] xrIni
-  - [x] Log
   - [x] Introduce module lookup abstraction
     - [x] Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods
     - [x] Implemend SDL backend
