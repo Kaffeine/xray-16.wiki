@@ -20,9 +20,10 @@ Linux port status:
   - [ ] Locator
     - [ ] Fix everything being lowered
     - [ ] Decide on forward <-> backward slashes. Note, that game resources also have paths.
-    - [ ] Introduce DirectoryLookup API
+    - [ ] Introduce DirectoryLookup API (WIP)
     - [ ] Implement the API for posix.
   - [ ] VFS
+    - [ ] Files mapping
   - [x] xrIni
   - [x] Introduce module lookup abstraction
     - [x] Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods
