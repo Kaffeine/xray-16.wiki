@@ -5,8 +5,8 @@ Libraries unbundling status:
 - [ ] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Use custom version for initial port)
 - [ ] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)
 - [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
-- [ ] Lzo [#47] (https://github.com/OpenXRay/xray-16/issues/47)
-- [ ] PPM [#48] (https://github.com/OpenXRay/xray-16/issues/48)
+- [x] Lzo [#47](https://github.com/OpenXRay/xray-16/issues/47)
+- [ ] PPM [#48](https://github.com/OpenXRay/xray-16/issues/48)
 - [x] OpenSSL
 
 Linux port status:
