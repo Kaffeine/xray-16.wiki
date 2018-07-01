@@ -49,10 +49,10 @@ Linux port status:
   - [x] Media
   - [x] PostProcess
   - [x] Text
-  - [ ] Threading
+  - [x] Threading
     - [x] Lock
-    - [ ] Event
-    - [ ] Trivial Threads API
+    - [x] Event
+    - [x] Trivial Threads API
   - [ ] LZO Wrapper
   - [ ] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
 - [ ] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
