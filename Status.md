@@ -7,7 +7,6 @@ Libraries unbundling status:
 - [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
 - [x] Lzo [#47](https://github.com/OpenXRay/xray-16/issues/47)
 - [ ] PPM [#48](https://github.com/OpenXRay/xray-16/issues/48)
-- [x] OpenSSL
 
 Linux port status:
 - [ ] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
